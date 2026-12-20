@@ -46,9 +46,9 @@ Most practice websites look fine but leak leads: slow pages, forms nobody answer
 
 ### Building now
 
-- 🧩 **Productized WordPress plugins and Elementor widgets**, licensed with recurring plans
-- 🤖 **An AI intake product for medical and legal practices** that qualifies leads, books consults and syncs to the CRM
-- 📦 **Ready-made automation templates** (n8n / Zapier) for practice operations
+- 🤖 **AI intake for practices**: answers inquiries, screens new patients or cases, and books consults into your calendar and CRM. *Early access is open: [book a call](https://calendly.com/agilexplore/30min).*
+- 🧩 **WordPress and Elementor plugins for practices**: free versions will be published here first.
+- 📦 **Automation templates**: ready-to-install n8n and Zapier workflows for intake, reminders and follow-up.
 
 ### Open-source
 
