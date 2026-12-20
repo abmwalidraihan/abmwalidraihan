@@ -1,11 +1,13 @@
 <h1 align="center">Hi, I'm Walid Raihan 👋</h1>
 
 <p align="center">
-  <b>Full-stack developer &amp; founder of <a href="https://agilexplore.com">Agilexplore</a></b><br>
-  WordPress · Laravel · Vue.js · AI automation for medical, legal and professional services practices
+  <b>Helping medical &amp; legal practices book more consults</b><br>
+  with AI intake, automation and high-converting websites.<br>
+  Founder of <a href="https://agilexplore.com">agileXplore</a>
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Client%20Revenue-%244M%2B-0A66C2?style=flat-square" alt="$4M+ client revenue">
   <img src="https://img.shields.io/badge/Experience-14%2B%20years-0A66C2?style=flat-square" alt="14+ years">
   <img src="https://img.shields.io/badge/Upwork-Top%20Rated%20Plus-14A800?style=flat-square&logo=upwork&logoColor=white" alt="Upwork Top Rated Plus">
   <img src="https://img.shields.io/badge/Job%20Success-100%25-14A800?style=flat-square" alt="100% Job Success">
@@ -16,7 +18,7 @@
 
 ### What I build
 
-I help US practices turn their website into a system that brings in and qualifies clients, then automate the busywork behind it.
+I help US medical and legal practices turn their website into a system that brings in and qualifies new clients, then automate the busywork behind it. My clients' sites have generated **$4M+ in revenue**.
 
 - **High-performance WordPress sites.** Elementor Pro, custom themes, ACF. Pixel-perfect from Figma, built for **95+ PageSpeed**.
 - **Custom plugins and widgets.** Calculators, multisite tools, membership flows (MemberPress + WP Fusion), WooCommerce extensions.
@@ -63,7 +65,9 @@ I help US practices turn their website into a system that brings in and qualifie
 
 ### Work with me
 
-I take on freelance projects and long-term partnerships with agencies and practices in the US.
+I take on projects and long-term partnerships with practices and agencies in the US.
+
+[![Book a free strategy call](https://img.shields.io/badge/Book%20a%20free%20strategy%20call-30%20min-0A66C2?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/agilexplore/30min)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/walidraihan)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:walid@agilexplore.com)
