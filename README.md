@@ -1,211 +1,70 @@
-<div align="center">
+<h1 align="center">Hi, I'm Walid Raihan 👋</h1>
 
-# 👋 Hey there, I'm Walid Raihan
-
-### Full-Stack Developer | WordPress Specialist | SaaS Builder
-
-<p>
-  <a href="https://linkedin.com/in/walidraihan"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://twitter.com/abmwalidraihan"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
-  <a href="mailto:walidraihan@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<p align="center">
+  <b>Full-stack developer &amp; founder of Agilexplore</b><br>
+  WordPress · Laravel · Vue.js · AI automation for medical, legal and professional services practices
 </p>
 
-**14+ years** of crafting high-performance web solutions | **$45/hr** | Open for new projects & opportunities
-
-</div>
-
----
-
-## 🚀 What I Do
-
-I'm a passionate full-stack developer specializing in building **fast, scalable, and user-friendly** web applications. I help businesses transform their digital presence through custom solutions that combine clean code with exceptional UX.
-
-```javascript
-const walid = {
-  code: ["JavaScript", "PHP", "HTML/CSS", "SQL"],
-  frameworks: ["Laravel", "Vue.js", "React.js", "Node.js"],
-  platforms: ["WordPress", "Shopify", "Webflow", "Wix"],
-  focus: ["Performance Optimization", "SaaS Development", "E-commerce"],
-  currentlyBuilding: "SaaS plugins & automation tools",
-  availableFor: "Freelance projects & long-term partnerships"
-};
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/Experience-14%2B%20years-0A66C2?style=flat-square" alt="14+ years">
+  <img src="https://img.shields.io/badge/Upwork-Top%20Rated%20Plus-14A800?style=flat-square&logo=upwork&logoColor=white" alt="Upwork Top Rated Plus">
+  <img src="https://img.shields.io/badge/Job%20Success-100%25-14A800?style=flat-square" alt="100% Job Success">
+  <img src="https://img.shields.io/badge/Hours-6AM–5PM%20EST-555?style=flat-square" alt="Working hours EST">
+</p>
 
 ---
 
-## 💼 Core Expertise
+### What I build
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
+I help US practices turn their website into a system that brings in and qualifies clients, then automate the busywork behind it.
 
-### 🎨 Frontend Development
-- **Vue.js** & **React.js** applications
-- Pixel-perfect **Figma to Code**
-- Responsive & accessible UI/UX
-- Performance optimization (95+ PageSpeed)
-- Custom animations & interactions
+- **High-performance WordPress sites.** Elementor Pro, custom themes, ACF. Pixel-perfect from Figma, built for **95+ PageSpeed**.
+- **Custom plugins and widgets.** Calculators, multisite tools, membership flows (MemberPress + WP Fusion), WooCommerce extensions.
+- **AI intake and automation.** Claude / OpenAI integrations, n8n and Zapier pipelines, GoHighLevel and CRM sync.
+- **Laravel and Vue.js apps.** REST APIs, dashboards, client portals.
+- **Search visibility.** Technical, on-page and local SEO, plus Google Ads landing pages that convert.
 
-    </td>
-    <td valign="top" width="50%">
+### Building now
 
-### ⚙️ Backend Development
-- **Laravel** REST APIs
-- **WordPress** custom development
-- Database design & optimization
-- Third-party API integrations
-- Membership & subscription systems
+- 🧩 **Productized WordPress plugins and Elementor widgets** with licensing and recurring plans
+- 🤖 **AI intake assistants** for medical and legal practices: qualify leads, book consults, sync to the CRM
+- ⚙️ **Automation templates** (n8n / Zapier) for practice operations
 
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
+### Stack
 
-### 🛒 E-commerce Solutions
-- **WooCommerce** custom development
-- **Shopify** theme customization
-- Payment gateway integration
-- Multilingual store setup
-- Custom calculators & tools
-
-    </td>
-    <td valign="top" width="50%">
-
-### 🔧 WordPress Mastery
-- Elementor Pro expert
-- MemberPress & WP Fusion
-- ACF & custom post types
-- IDX/MLS real estate integration
-- SEO optimization
-
-    </td>
-  </tr>
-</table>
-
----
-
-## 🛠️ Technology Stack
-
-<details open>
-<summary><b>Click to expand</b></summary>
-
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-### Frameworks & Libraries
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-
-### Platforms & CMS
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<br>
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor%20Pro-92003B?style=flat-square&logo=elementor&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
 ![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=flat-square&logo=webflow&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white)
-
-### Tools & DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+<br>
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-2D6BFF?style=flat-square)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4A00?style=flat-square&logo=zapier&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+### Open-source
 
-</details>
+| Project | What it does |
+|---|---|
+| [Multisite-Location-Dropdown](https://github.com/abmwalidraihan/Multisite-Location-Dropdown) | WordPress plugin: a `[multisite_dropdown]` shortcode that lists every site in a multisite network. Handy for multi-location practices. |
+| [woocommerce-calculator](https://github.com/abmwalidraihan/woocommerce-calculator) | WooCommerce area-based pricing: customers enter dimensions, price updates live. |
 
----
+### Work with me
 
-## 🎯 Specialized Solutions I Build
+I take on freelance projects and long-term partnerships with agencies and practices in the US.
 
-### 🔧 Custom WordPress Development
-- High-performance themes from scratch or Figma designs
-- Advanced custom post types and taxonomies
-- WooCommerce custom functionality and checkout flows
-- Membership sites with MemberPress integration
-- Real estate solutions with IDX/MLS integration
-
-### ⚡ Laravel Applications
-- RESTful API development and integration
-- Custom admin dashboards and CRM systems
-- Database optimization and query performance
-- Authentication and authorization systems
-- Payment gateway integrations (Stripe, PayPal, etc.)
-
-### 🛍️ E-commerce Solutions
-- Shopify theme customization and app integration
-- WooCommerce advanced product configurations
-- Custom pricing calculators and configurators
-- Multi-currency and multilingual store setup
-- Subscription and recurring payment systems
-
-### 🚀 SaaS & Automation
-- Custom WordPress plugins with licensing systems
-- Domain-locked license key management
-- Marketing automation with n8n and Zapier
-- Third-party API integrations (Keap, GoHighLevel, etc.)
-- Automated content generation pipelines
-
-### 🎨 Modern Frontend Applications
-- Vue.js and React.js single-page applications
-- Interactive UI components and animations
-- Real-time data visualization dashboards
-- Progressive Web Apps (PWA)
-- Responsive, mobile-first design
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=abmwalidraihan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abmwalidraihan&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
----
-
-## 🎯 What I'm Currently Working On
-
-- 🔨 Building SaaS WordPress plugins for business automation
-- 🚀 Developing custom Elementor widgets and calculators
-- 🤖 Creating AI-powered content generation pipelines
-- 📈 Exploring marketing automation with n8n and Zapier
-- 💡 Open to exciting freelance projects and partnerships
-
----
-
-## 💬 Let's Connect!
-
-I'm always interested in collaborating on interesting projects or discussing new opportunities. Whether you need a custom WordPress solution, a high-performance e-commerce store, or a complete web application, I'm here to help!
-
-<div align="center">
-
-### 📫 Reach Out
-
-**Email:** walidraihan@gmail.com  
-**Location:** Bangladesh 🇧🇩  
-**Work Hours:** 6 AM - 5 PM EST
-
-<p>
-  <a href="https://linkedin.com/in/walidraihan"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://twitter.com/abmwalidraihan"><img src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-  <a href="https://fb.com/walid.raihan.984"><img src="https://img.shields.io/badge/-Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-  <a href="https://instagram.com/walidraihan"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-</p>
-
----
-
-<img src="https://komarev.com/ghpvc/?username=abmwalidraihan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-
-**⭐ Feel free to star my repositories if you find them useful!**
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/walidraihan)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:walidraihan@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Abmwalidraihan)
