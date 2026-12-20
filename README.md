@@ -1,36 +1,60 @@
-<h1 align="center">Hi, I'm Walid Raihan 👋</h1>
+<h1 align="center">Walid Raihan</h1>
 
 <p align="center">
   <b>Helping medical &amp; legal practices book more consults</b><br>
-  with AI intake, automation and high-converting websites.<br>
-  Founder of <a href="https://agilexplore.com">agileXplore</a>
+  with AI intake, automation and high-converting websites.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Client%20Revenue-%244M%2B-0A66C2?style=flat-square" alt="$4M+ client revenue">
-  <img src="https://img.shields.io/badge/Experience-14%2B%20years-0A66C2?style=flat-square" alt="14+ years">
+  <img src="https://img.shields.io/badge/Experience-14%2B%20years-0A66C2?style=flat-square" alt="14+ years experience">
   <img src="https://img.shields.io/badge/Upwork-Top%20Rated%20Plus-14A800?style=flat-square&logo=upwork&logoColor=white" alt="Upwork Top Rated Plus">
   <img src="https://img.shields.io/badge/Job%20Success-100%25-14A800?style=flat-square" alt="100% Job Success">
-  <img src="https://img.shields.io/badge/Hours-6AM–5PM%20EST-555?style=flat-square" alt="Working hours EST">
+</p>
+
+<p align="center">
+  <a href="https://calendly.com/agilexplore/30min"><img src="https://img.shields.io/badge/Book%20a%20free%20strategy%20call-30%20min-0A66C2?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a free strategy call"></a>
+</p>
+
+<p align="center">
+  Founder of <a href="https://agilexplore.com"><b>agileXplore</b></a> · Working US Eastern hours, 6 AM – 5 PM EST
 </p>
 
 ---
 
-### What I build
+### How I help practices
 
-I help US medical and legal practices turn their website into a system that brings in and qualifies new clients, then automate the busywork behind it. My clients' sites have generated **$4M+ in revenue**.
+Most practice websites look fine but leak leads: slow pages, forms nobody answers after hours, and staff re-typing the same details into three systems. I fix the whole path from first visit to booked consult.
 
-- **High-performance WordPress sites.** Elementor Pro, custom themes, ACF. Pixel-perfect from Figma, built for **95+ PageSpeed**.
-- **Custom plugins and widgets.** Calculators, multisite tools, membership flows (MemberPress + WP Fusion), WooCommerce extensions.
-- **AI intake and automation.** Claude / OpenAI integrations, n8n and Zapier pipelines, GoHighLevel and CRM sync.
-- **Laravel and Vue.js apps.** REST APIs, dashboards, client portals.
-- **Search visibility.** Technical, on-page and local SEO, plus Google Ads landing pages that convert.
+| | What it is | What changes for the practice |
+|---|---|---|
+| 🤖 **AI intake** | An assistant on your site, built on Claude or OpenAI, that answers questions, screens new inquiries and books consults, 24/7 | After-hours leads get answered and qualified instead of going cold |
+| ⚙️ **Automation** | n8n, Zapier and GoHighLevel workflows connecting forms, calendar, CRM, email and SMS | Follow-ups go out automatically; staff stop doing data entry |
+| 🚀 **High-converting websites** | WordPress + Elementor Pro sites built for speed (**95+ PageSpeed**), local SEO and clear calls to action | More visitors turn into calls and booked consults |
+
+### For developers and agencies
+
+14 years of hands-on build work. I take white-label and long-term projects.
+
+- **WordPress engineering:** custom themes and plugins, Elementor widgets, ACF, Multisite, MemberPress + WP Fusion membership flows
+- **WooCommerce:** custom pricing logic, calculators, checkout and payment integrations
+- **Laravel + Vue.js:** REST APIs, dashboards, client portals
+- **Shopify and Webflow:** theme work and custom builds
+- **SEO:** technical, on-page and local SEO, plus Google Ads landing pages
+- **Performance:** Core Web Vitals tuning, pixel-perfect builds from Figma
 
 ### Building now
 
-- 🧩 **Productized WordPress plugins and Elementor widgets** with licensing and recurring plans
-- 🤖 **AI intake assistants** for medical and legal practices: qualify leads, book consults, sync to the CRM
-- ⚙️ **Automation templates** (n8n / Zapier) for practice operations
+- 🧩 **Productized WordPress plugins and Elementor widgets**, licensed with recurring plans
+- 🤖 **An AI intake product for medical and legal practices** that qualifies leads, books consults and syncs to the CRM
+- 📦 **Ready-made automation templates** (n8n / Zapier) for practice operations
+
+### Open-source
+
+| Project | What it does |
+|---|---|
+| [woocommerce-calculator](https://github.com/abmwalidraihan/woocommerce-calculator) | WooCommerce plugin for price-by-area products: customers enter width and height, the price updates live, and the dimensions follow the order through checkout. |
+| [Multisite-Location-Dropdown](https://github.com/abmwalidraihan/Multisite-Location-Dropdown) | WordPress Multisite plugin: one shortcode gives multi-location practices a "choose your location" menu that lists every site. |
 
 ### Stack
 
@@ -48,27 +72,21 @@ I help US medical and legal practices turn their website into a system that brin
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
 ![Webflow](https://img.shields.io/badge/Webflow-4353FF?style=flat-square&logo=webflow&logoColor=white)
 <br>
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Zapier](https://img.shields.io/badge/Zapier-FF4F00?style=flat-square&logo=zapier&logoColor=white)
 ![GoHighLevel](https://img.shields.io/badge/GoHighLevel-2D6BFF?style=flat-square)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### Open-source
+---
 
-| Project | What it does |
-|---|---|
-| [Multisite-Location-Dropdown](https://github.com/abmwalidraihan/Multisite-Location-Dropdown) | WordPress plugin: a `[multisite_dropdown]` shortcode that lists every site in a multisite network. Handy for multi-location practices. |
-| [woocommerce-calculator](https://github.com/abmwalidraihan/woocommerce-calculator) | WooCommerce area-based pricing: customers enter dimensions, price updates live. |
+### Let's talk
 
-### Work with me
+Tell me where your practice is losing leads, and I'll show you what I'd fix first. The call is free and there's no obligation.
 
-I take on projects and long-term partnerships with practices and agencies in the US.
-
-[![Book a free strategy call](https://img.shields.io/badge/Book%20a%20free%20strategy%20call-30%20min-0A66C2?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/agilexplore/30min)
-
+[![Book a free strategy call](https://img.shields.io/badge/Book%20a%20call-0A66C2?style=for-the-badge&logo=calendly&logoColor=white)](https://calendly.com/agilexplore/30min)
+[![Email](https://img.shields.io/badge/walid%40agilexplore.com-333333?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:walid@agilexplore.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/walidraihan)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:walid@agilexplore.com)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Abmwalidraihan)
+[![agileXplore](https://img.shields.io/badge/agilexplore.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://agilexplore.com)
