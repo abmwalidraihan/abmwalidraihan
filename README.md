@@ -17,7 +17,8 @@
 </p>
 
 <p align="center">
-  Founder of <a href="https://agilexplore.com"><b>agileXplore</b></a> · Working US Eastern hours, 6 AM – 5 PM EST
+  <b>Founder &amp; Growth/AI Automation Consultant</b> at <a href="https://agilexplore.com"><b>agileXplore</b></a> (since 2016)<br>
+  Working US Eastern hours, 6 AM – 5 PM EST
 </p>
 
 ---
