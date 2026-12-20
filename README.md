@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Walid Raihan 👋</h1>
 
 <p align="center">
-  <b>Full-stack developer &amp; founder of Agilexplore</b><br>
+  <b>Full-stack developer &amp; founder of <a href="https://agilexplore.com">Agilexplore</a></b><br>
   WordPress · Laravel · Vue.js · AI automation for medical, legal and professional services practices
 </p>
 
